@@ -6,7 +6,9 @@ Just a few quick notes first:
 
 * The code is written for d3.js v.3.2.8 which has a distinct set of and style for calling methods. 
 * The codebase is written in JS and Python; in respect to Python, it makes calls to two sets of API's ... one accessing a MySQL DB and the other (main) one accessing MongoDB.
-* API calls follow a standard pattern. See [API implementation](#api-implementation) below.
+* API calls follow a standard pattern. 
+** One important query is: http://localhost:8080/api/v1/query?service=nsides&meta=get_top_10_effects&q=19097016
+** See [API implementation](#api-implementation) below for more details
 
 ### D3.js
 The visualization is written in D3.js version v.3. We are using the hosted version (http://d3js.org/d3.v3.min.js) as the one taken from QTDB did not function as expected. Consider checking in hosted version into this repos.
