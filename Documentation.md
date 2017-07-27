@@ -4,7 +4,7 @@ This document itemizes some of the themes and issues to be aware of when continu
 
 Just a few quick notes first:
 
-* The code is written for d3.js v.3.2.8 which has a distinct set of and style for calling methods. 
+* The code is written for d3.js v.4 which has a distinct set of and style for calling methods. 
 * The codebase is written in JS and Python; in respect to Python, it makes calls to two sets of API's ... one accessing a MySQL DB and the other (main) one accessing MongoDB.
 * API calls follow a standard pattern. 
 ** One important query is: http://localhost:8080/api/v1/query?service=nsides&meta=get_top_10_effects&q=19097016
@@ -50,8 +50,4 @@ As per the QTDB project, a new FauxDOM file has been added (./index/js/PlotFauxD
 
 ### Bugs and Issues
 
-* The d3.js Y Axis labeling drops off when scale is not set
-* The MongoDB call to "get_top_10_effects" is not yet functional
-** Two methods for fixing are available -- using the MongoDB Aggregate function versus the MapReduce function
-** See sample code in query_nsides_mongo.py for outline of both paths
-* The integration into PlotFauxDOM.js throws an invalid character error and was thus removed; this could be due to the wrong version of d3.js or alternative package.
+* The mobile responsive code does not alter the d3.js code in anyway. Consider updating d3 so that fonts scale appropriately
