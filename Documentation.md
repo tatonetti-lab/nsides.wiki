@@ -11,7 +11,7 @@ Just a few quick notes first:
 ** See [API implementation](#api-implementation) below for more details
 
 ### D3.js
-The visualization is written in D3.js version v.3. We are using the hosted version (http://d3js.org/d3.v3.min.js) as the one taken from QTDB did not function as expected. Consider checking in hosted version into this repos.
+The visualization is written in D3.js version v.4. We are using the hosted version (http://d3js.org/d3.v4.min.js). Consider checking in hosted version into this repos.
 
 #### Visualization Enumerated Features
 The visualization features two items of note: the grid and mouseover; both of these need to be coupled to the React.JS functionality.
