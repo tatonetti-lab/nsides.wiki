@@ -10,6 +10,13 @@ Just a few quick notes first:
 ** One important query is: http://localhost:8080/api/v1/query?service=nsides&meta=get_top_10_effects&q=19097016
 ** See [API implementation](#api-implementation) below for more details
 
+### Responsive Layout
+The layout has a `media query` added to provide responsive layouts when on a Mobile device or Tablet. We employ a single block `@media only screen and (max-width: 600px) {` that then alters the behavior of the `.select_container, .select_container_effect, #header-content, #header h3, #header, .svg-container, .footer-img, #footer` elements.
+
+Additionally, to provide scaling per the original aspect ratio of the graph as well as centering, we use a naive approach on lines 190-195 of the main nsides_dev.html page. We use the style properties `preserveAspectRatio, viewBox` and d3.js `classed` function to implement the scaling and removed the static style attributes `width, height`.
+
+We can consider the usage of the FauxDOM React+D3.js strategy (as employed with the [qtdb histogram](https://github.com/tal-baum/deltaQTDb/blob/master/js/HistogramFauxDOM.js)) for a more tightly coupled display.
+
 ### D3.js
 The visualization is written in D3.js version v.4. We are using the hosted version (http://d3js.org/d3.v4.min.js). Consider checking in hosted version into this repos.
 
